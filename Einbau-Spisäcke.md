@@ -1,14 +1,14 @@
 Die im Jeton verwendeten Spisäcke sind ursprünglich von Clown-Sails. Inzwischen wurden auch einige selbst hergestellt.
-Die Säcke sind aus Tuch haben die Form eines Kasten, der nach unten schmaler wird.
+Die Säcke sind aus Tuch und haben die Form eines Kastens, der nach unten schmaler wird.
 
 Rechteck oben: 40 cm x 25 cm<br>
 Rechteck unten: 30 cm x 21 cm<br>
 Höhe: 44 cm<br>
 
-Auf der dem Cockpit zugewandten Seite ist meistens eine Tasche aufgenäht.
+Auf der dem Cockpit zugewandten Seite (hinten) ist meistens eine Tasche aufgenäht.
 An den Seiten zum Mast hin sind ebenfalls Taschen für die fallen aufgenäht.
 
-An der oberen Öffnung sind zwei Klappen. Die breite Klappe 16 cm ist an der dem Cockpit zugewandten Seite, die schmale Klappe (7 cm) ist dem Bug zugewandt.
+An der oberen Öffnung sind zwei Klappen. Die breite Klappe (16 cm) ist an der hinteren Seite, die schmale Klappe (7 cm) vorne.
 
 An der Oberkante der Säcke sind Hohlsäume, durch die eine Gummileine gezogen wird, um die Säcke aufzuhängen. Ebenfalls an den Kanten der Klappen sind Hohlsäume, um die Klappen zu spannen.
 
