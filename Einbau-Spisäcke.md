@@ -26,7 +26,9 @@ Hat das Boot eine Mastführung mit Querstange sind an dem Gestell normalerweise 
 
 Hat das Boot noch eine Original-Mastführung aus Edelstahlrohr, sollten außen zwei weitere Ösen angebracht werden.
 
->> Hier brauchen wir noch Bilder.
+Die Anbringung von Ösen am Edelstahl-Rohr ist umständlich und schwierig. Man kann die Gummileine auch anknoten (s. u.).
+
+> **Hier brauchen wir noch Bilder von Questo Ernesto und Windhexe**.
 
 ## Befestigung mit Gummileine, wenn eine Mastführung mit Querstange vorhanden ist.
 Beide Säcke werden mit 6 mm-Gummileine aufgehängt:
@@ -49,3 +51,9 @@ Die Klappen werden mit 5mm-Gummileine gespannt:
 * Beide Enden der Gummileine werden zwischen den beiden mittleren Ösen am Rohr der Mastführung mit einem Kreuzknoten verbunden.
 
 > Die Gummileine für Spannung der Klappen wird nur moderat gespannt, damit der Spi sich leicht herausziehen und einpacken lässt.
+
+## Befestigung mit Gummileine, wenn eine Original-Mastführung aus Edelstahl-Rohr vorhanden ist.
+Wenn man keine Ösen an das Edelstahl-Rohr anbringen will, muss man knoten:
+* Die 6mm-Gummiline wird mit einem Webeleinsteg, der mit einem Achtnoten gesichert ist, an das Rohr angeknotet,
+* dann entsprechend durch die Hohläume und die Ösen außen gezogen.
+* In der Mitte wird die Gummileine ebenfalls mit Webeleinstegen an das Rohr geknotet.
