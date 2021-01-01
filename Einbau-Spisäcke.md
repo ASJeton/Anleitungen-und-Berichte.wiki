@@ -30,7 +30,7 @@ Die Anbringung von Ösen am Edelstahl-Rohr ist umständlich und schwierig. Man k
 
 > **Hier brauchen wir noch Bilder von Questo Ernesto und Windhexe**.
 
-## Befestigung mit Gummileine, wenn eine Mastführung mit Querstange vorhanden ist.
+## Befestigung mit Gummileine, wenn eine Mastführung mit Querstange vorhanden ist
 Beide Säcke werden mit 6 mm-Gummileine aufgehängt:
 * Die Leine beginnt an einer der hinteren Ösen innen am Rohr der Mastführung. Das Ende der Leine wird mit einem Achtknoten belegt,
 * wird durch den hinteren Hohlsaum gezogen.
@@ -52,7 +52,7 @@ Die Klappen werden mit 5mm-Gummileine gespannt:
 
 > Die Gummileine für Spannung der Klappen wird nur moderat gespannt, damit der Spi sich leicht herausziehen und einpacken lässt.
 
-## Befestigung mit Gummileine, wenn eine Original-Mastführung aus Edelstahl-Rohr vorhanden ist.
+## Befestigung mit Gummileine, wenn eine Original-Mastführung aus Edelstahl-Rohr vorhanden ist
 Wenn man keine Ösen an das Edelstahl-Rohr anbringen will, muss man knoten:
 * Die 6mm-Gummiline wird mit einem Webeleinsteg, der mit einem Achtnoten gesichert ist, an das Rohr angeknotet,
 * dann entsprechend durch die Hohläume und die Ösen außen gezogen.
