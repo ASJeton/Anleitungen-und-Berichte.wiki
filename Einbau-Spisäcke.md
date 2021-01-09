@@ -55,5 +55,5 @@ Die Klappen werden mit 5mm-Gummileine gespannt:
 ## Befestigung mit Gummileine, wenn eine Original-Mastführung aus Edelstahl-Rohr vorhanden ist
 Wenn man keine Ösen an das Edelstahl-Rohr anbringen will, muss man knoten:
 * Die 6mm-Gummiline wird mit einem Webeleinsteg, der mit einem Achtnoten gesichert ist, an das Rohr angeknotet,
-* dann entsprechend durch die Hohläume und die Ösen außen gezogen.
+* dann entsprechend durch die Hohlsäume der Säcke und die Ösen außen gezogen.
 * In der Mitte wird die Gummileine ebenfalls mit Webeleinstegen an das Rohr geknotet.
