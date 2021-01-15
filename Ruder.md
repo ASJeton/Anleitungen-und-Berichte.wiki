@@ -1,14 +1,16 @@
+
 # Umriss
 Beim Design des Ruderumrisses gehen wir von folgenden Grundsätzen aus:
 * Ein Ruder sollte wie alle Tragflügel möglichst eine elliptische Auftriebsverteilung haben. Diese wird bei einem freistehenden Tragflügel mit einem elliptischem Umriss erreicht. Da das Ruder von der Wasseroberfläche ins Wasser ragt, verwendet man eine Halbellipse. Da das Wasser direkt unter dem Boot schneller fließt, somit mehr Auftrieb erzeugt, sollte die Breite des Ruders an der Wasserlinie etwas schmaler sein.
-* Hohe schmale Tragflügel haben bei gleicher Fläche ein besseres Verhältnis von Auftrieb zu Wiederstand. Also nutzen wir die maximal zulässige Tiefe von 177 mm aus und machen das Ruder schmal.
+* Hohe schmale Tragflügel haben bei gleicher Fläche ein besseres Verhältnis von Auftrieb zu Wiederstand. Also nutzen wir die maximal zulässige Tiefe von 700 mm aus und machen das Ruder schmal.
 * Das Ruder sollte leicht balanciert sein. Die Vorderkante soll möglichst vor der Drehachse liegen.
 
-Und so sieht es dann aus:
+Und so sieht es dann aus: Schablone und Rohling
 ![CIWM8650](https://user-images.githubusercontent.com/76402452/103477290-c8ec0200-4dbd-11eb-9b94-9ac1c3ae1f9a.JPG)
 
 # Profil
-TBD
+* Wir nutzen die maximale Dicke: 30mm
+* Wir verwenden ein Auftriebsprofil: TBD
 
 # Massen
 | Was | Masse [Kg]|
