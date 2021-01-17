@@ -21,14 +21,15 @@ Hat das Boot eine Mastführung mit Querstange sind an dem Gestell normalerweise 
 * 2 Ösen jeweils backbord und steuerbord müssen ggf. angebracht werden:
   * 36 mm unter der Decksoberkante
   * 20 cm und 30 cm vor der Querstange
-  * Lage horizontal
+  * Lage: horizontal
   * Anbringung mit Popnieten.
+
+![Ösen für Spisäcke 1](https://github.com/ASJeton/Anleitungen-und-Berichte/blob/main/images/%C3%96sen%20f%C3%BCr%20Spis%C3%A4cke.jpg)
 
 Hat das Boot noch eine Original-Mastführung aus Edelstahlrohr, sollten außen zwei weitere Ösen angebracht werden.
 
 Die Anbringung von Ösen am Edelstahl-Rohr ist umständlich und schwierig. Man kann die Gummileine auch anknoten (s. u.).
 
-![Ösen für Spisäcke 1](images/Ösen für Spisäcke.jpg)
 > **Hier brauchen wir noch Bilder von Windhexe**.
 
 ## Befestigung mit Gummileine, wenn eine Mastführung mit Querstange vorhanden ist
