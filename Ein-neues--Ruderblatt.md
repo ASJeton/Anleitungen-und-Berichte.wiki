@@ -1,4 +1,4 @@
-Wir bauen mal wieder ein neues Ruderblatt. Für Cello 1584 habe ich mal ein Ruder bauen lassen, für das wir einen neuen Umriss designed haben. Diesen Umriss werden wir verwenden. Als Rohling haben wir ein stabverleimtes Brett aus ziemlich leichtem Holz aus einer Schrankwand. Das profilierte Ruder wird dann mir Glasgewebe verstärkt. Das Gewicht wird dann zusammen mit dem Klepper-Ruderkopf bei ca. 4 Kg liegen.
+Wir bauen mal wieder ein neues Ruderblatt. Für Cello 1684 habe ich mal ein Ruder bauen lassen. Wir hatten einen neuen Umriss designed hatten. Das Ruder hat sich bestens bewährt. Diesen Umriss werden wir also verwenden. Als Rohling haben wir ein stabverleimtes Brett aus ziemlich leichtem Holz aus einer Schrankwand. Das profilierte Ruder wird dann mit Glasgewebe verstärkt. Das Gewicht wird dann zusammen mit dem Klepper-Ruderkopf bei ca. 4 Kg liegen.
 
 # Umriss
 Beim Design des Ruderumrisses gehen wir von folgenden Grundsätzen aus:
