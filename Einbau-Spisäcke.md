@@ -54,6 +54,13 @@ Die Klappen werden mit 5mm-Gummileine gespannt:
 
 > Die Gummileine für Spannung der Klappen wird nur moderat gespannt, damit der Spi sich leicht herausziehen und einpacken lässt.
 
+Auf diesem Bild sind die Spisäcke im Proinziep richtig aufgehängt, aber:
+* das 6mm-Gummi ist zu schwach gespannt oder augeleiert.
+* Das 5mm-Gummi für die Klappen läft falsch herum durch die Öse (von oben nach unten).
+
+![Spisack-Aufhängung](https://github.com/ASJeton/Trainingsgruppe-Berlin/blob/main/images/Demi%20Sec/P1010194.JPG)
+
+
 ## Befestigung mit Gummileine, wenn eine Original-Mastführung aus Edelstahl-Rohr vorhanden ist
 Wenn man keine Ösen an das Edelstahl-Rohr anbringen will, muss man knoten:
 * Die 6mm-Gummiline wird mit einem Webeleinsteg, der mit einem Achtnoten gesichert ist, an das Rohr angeknotet,
