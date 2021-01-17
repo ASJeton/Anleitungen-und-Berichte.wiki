@@ -28,7 +28,7 @@ Hat das Boot noch eine Original-Mastführung aus Edelstahlrohr, sollten außen z
 
 Die Anbringung von Ösen am Edelstahl-Rohr ist umständlich und schwierig. Man kann die Gummileine auch anknoten (s. u.).
 
-![Ösen für Spisäcke 1](images/Ösen%20für%20Spisäcke.jpg)
+![Ösen für Spisäcke 1](images/Ösen für Spisäcke.jpg)
 > **Hier brauchen wir noch Bilder von Windhexe**.
 
 ## Befestigung mit Gummileine, wenn eine Mastführung mit Querstange vorhanden ist
