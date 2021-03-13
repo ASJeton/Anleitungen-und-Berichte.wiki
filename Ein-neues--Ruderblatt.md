@@ -35,6 +35,9 @@ Um die Kanten des Ruders zu verstärken, wird eine Nut von ca. 15 mm Tiefe an de
 
 ![20210114_Nut_mit_Roving_gefüllt](https://user-images.githubusercontent.com/76402452/104603712-f7e75b00-567c-11eb-8181-57ffd3fa56e0.jpg)
 
+## Verstärkung für die Drehachse
+Die Bohrung für die Schraube des Klappruders soll nicht einfach ins Holz gebohrt werden, weil dann Wasser ins Holz eindringt. Deswegen wird an der Stelle der Bohrung ein Loch von z. B. 16 mm Dicke gebohrt und beim Laminieren mit Harz gefüllt. Das Loch für die Schraube (8 mm) wird dann ins Harz gebohrt.
+
 ## Profilierung
 Das Profil wird mit Hobel, Raspel und Schleifpapier geformt. Zur Kontrolle werden Profilschablonen für verschiedene Profiltiefen mit entsprechender 14,6 % Dicke verwendet. In höhe der Wasserlinie wird das Profil vorne angespitzt.
 
