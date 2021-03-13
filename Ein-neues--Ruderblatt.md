@@ -36,6 +36,6 @@ Um die Kanten des Ruders zu verstärken, wird eine Nut von ca. 15 mm Tiefe an de
 ![20210114_Nut_mit_Roving_gefüllt](https://user-images.githubusercontent.com/76402452/104603712-f7e75b00-567c-11eb-8181-57ffd3fa56e0.jpg)
 
 ## Profilierung
-Das Profil wird mit Hobel, Raspel und Schleifpapier geformt. 
+Das Profil wird mit Hobel, Raspel und Schleifpapier geformt. Zur Kontrolle werden Profilschablonen für verschiedene Profiltiefen mit entsprechender 14,6 % Dicke verwendet. In höhe der Wasserlinie wird das Profil vorne angespitzt.
 
 ![20210124_162229_001](https://user-images.githubusercontent.com/76402452/105636144-22000080-5e67-11eb-9197-052d99fdc342.jpg)
