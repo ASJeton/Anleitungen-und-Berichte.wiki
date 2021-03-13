@@ -39,3 +39,6 @@ Um die Kanten des Ruders zu verstärken, wird eine Nut von ca. 15 mm Tiefe an de
 Das Profil wird mit Hobel, Raspel und Schleifpapier geformt. Zur Kontrolle werden Profilschablonen für verschiedene Profiltiefen mit entsprechender 14,6 % Dicke verwendet. In höhe der Wasserlinie wird das Profil vorne angespitzt.
 
 ![20210124_162229_001](https://user-images.githubusercontent.com/76402452/105636144-22000080-5e67-11eb-9197-052d99fdc342.jpg)
+
+## Laminat und Lackierung
+Das gesamte Ruder wird mit zwei Lagen Glasgewebe 240 g/qm und Epoxy-Laminierharz verstärkt. Um die Gewebestruktur zu füllen wird die Fläche mit Epoxy-Laminierharz satt gestrichen. Dies Fläche wird mit Schleifpaier (Körnung 120) geschliffen. Schließlich wird eine Schicht Epoxy-Topcoat aufgetragen. Diese Schicht ist hochglänzend, das Harz verläuft gut. Die Oberfläche kann aber auch feingeschliffen (bis Körnung 1000) und poliert werden.
