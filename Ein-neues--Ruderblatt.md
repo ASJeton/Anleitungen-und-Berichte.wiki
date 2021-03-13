@@ -11,8 +11,14 @@ Und so sieht es dann aus: Schablone und Rohling
 
 # Profil
 * Wir nutzen die maximale Dicke: 30mm
-* Wir verwenden ein Auftriebsprofil: TBD
+* Wir verwenden ein Auftriebsprofil (im Gegensatz zu Laminarprofil) Laminarprofile haben einen etwas geringeren Wasserwiderstand, allerdings nur bei kleinen Anstellwinkeln. Außerdem reißt bei größerem Druck die Strömung eher ab. Für ein Ruder ist also ein Auftriebsprofil besser geeignet. 
 
+NACA00xx-Profile sind Auftriebsprofile Man findet Profiltabellen z. B.
+[hier](http://airfoiltools.com/airfoil/details?airfoil=naca0015-il). NACA0010 und NACA0015 sind z. B. Auftriebsprofile mit einer Dicke von 10 % bzw. 15 % der Profiltiefe. Die Profile verschiedener Dicke können durch Skalierung umgerechnet werden.
+
+Die größte Profiltiefe unseres Unser Ruderumrisses ist 205 mm. Für ein Ruder mit einer Dicke von 30 mm brauchen wir ein Profil mit der größten Dicke von 14,6 % der Profiltiefe. 
+
+![20210124_162229_001](https://user-images.githubusercontent.com/76402452/105636144-22000080-5e67-11eb-9197-052d99fdc342.jpg)
 # Massen
 | Was | Masse [Kg]|
 | -- | -- |
