@@ -31,7 +31,7 @@ Die größte Profiltiefe unseres Unser Ruderumrisses ist 205 mm. Für ein Ruder 
 | Rohling Kleinmachnow profiliert, mit Verstärkung der Kanten | 1,7 |
 
 ## Verstärkung der Nase und der Achterkante
-Um die Kanten des Ruders zu verstärken, wird eine Nut von ca. 15 mm Tiefe an der Achterkante und 7 mm Tiefe an der Vorderkante eingefräst und mur Roving und Epoxy zulaminiert, bevor das Profil geformt wird.
+Um die Kanten des Ruders zu verstärken, wird eine Nut von ca. 15 mm Tiefe an der Achterkante und 7 mm Tiefe an der Vorderkante eingefräst und mit Roving und Epoxy zulaminiert, bevor das Profil geformt wird.
 
 ![20210114_Nut_mit_Roving_gefüllt](https://user-images.githubusercontent.com/76402452/104603712-f7e75b00-567c-11eb-8181-57ffd3fa56e0.jpg)
 
