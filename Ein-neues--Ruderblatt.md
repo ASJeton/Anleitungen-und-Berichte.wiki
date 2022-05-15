@@ -1,9 +1,9 @@
-Wir bauen mal wieder ein neues Ruderblatt. Für Cello 1684 habe ich mal ein Ruder bauen lassen. Wir hatten einen neuen Umriss designed hatten. Das Ruder hat sich bestens bewährt. Diesen Umriss werden wir also verwenden. Als Rohling haben wir ein stabverleimtes Brett aus ziemlich leichtem Holz aus einer Schrankwand. Das profilierte Ruder wird dann mit Glasgewebe verstärkt. Das Gewicht wird dann zusammen mit dem Klepper-Ruderkopf bei ca. 4 Kg liegen.
+Wir bauen mal wieder ein neues Ruderblatt. Für Cello 1684 habe ich mal ein Ruder bauen lassen. Dafür hatten wir einen neuen Umriss designed. Das Ruder hat sich bestens bewährt. Diesen Umriss werden wir also verwenden. Als Rohling haben wir ein stabverleimtes Brett aus ziemlich leichtem Holz aus einer Schrankwand. Das profilierte Ruder wird dann mit Glasgewebe verstärkt. Das Gewicht wird dann zusammen mit dem Klepper-Ruderkopf bei ca. 4 Kg liegen.
 
 ## Umriss
 Beim Design des Ruderumrisses gehen wir von folgenden Grundsätzen aus:
 * Ein Ruder sollte wie alle Tragflügel möglichst eine elliptische Auftriebsverteilung haben. Diese wird bei einem freistehenden Tragflügel mit einem elliptischem Umriss erreicht. Da das Ruder von der Wasseroberfläche ins Wasser ragt, verwendet man eine Halbellipse. Da das Wasser direkt unter dem Boot schneller fließt, somit mehr Auftrieb erzeugt, sollte die Breite des Ruders an der Wasserlinie etwas schmaler sein.
-* Hohe schmale Tragflügel haben bei gleicher Fläche ein besseres Verhältnis von Auftrieb zu Wiederstand. Also nutzen wir die maximal zulässige Tiefe von 700 mm aus und machen das Ruder schmal.
+* Hohe schmale Tragflügel haben bei gleicher Fläche ein besseres Verhältnis von Auftrieb zu Wiederstand. Also nutzen wir die maximal zulässige Tiefe von 700 mm aus und machen das Ruder schmal. Den maximal möglichen Ruderumriss müssen wir natürlich einhalten. Das Ruder darf aber beliebig kleiner sein.
 * Das Ruder sollte leicht balanciert sein. Die Vorderkante soll möglichst vor der Drehachse liegen.
 
 Und so sieht es dann aus: Schablone und Rohling
